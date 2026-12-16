@@ -2,7 +2,7 @@
 
 > **German International University — Faculty of Informatics and Computer Science**
 > **Course:** Ethical Hacking and Penetration Testing — Spring 2026
-> **Student:** Ebram Nageh — `13006318`
+> **Student:** Ebram Nageh
 
 ---
 
@@ -324,7 +324,6 @@ It separates three things that beginners often mix:
 | | |
 |---|---|
 | **Name** | Ebram Nageh |
-| **Student ID** | 13006318 |
 | **Course** | Ethical Hacking and Penetration Testing — Spring 2026 |
 | **Institution** | German International University — Faculty of Informatics and Computer Science |
 
